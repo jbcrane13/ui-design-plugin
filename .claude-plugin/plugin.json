@@ -1,0 +1,9 @@
+{
+  "name": "ui-design",
+  "version": "0.1.0",
+  "description": "Craft distinctive, visually striking UIs that avoid generic AI slop aesthetics. Covers web (React, HTML, Tailwind) and SwiftUI with opinionated guidance on typography, color, motion, and backgrounds.",
+  "author": {
+    "name": "Blake Crane"
+  },
+  "keywords": ["ui", "design", "aesthetics", "frontend", "swiftui", "react"]
+}
